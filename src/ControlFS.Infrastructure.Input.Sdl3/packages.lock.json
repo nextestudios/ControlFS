@@ -4,9 +4,9 @@
     "net10.0": {
       "ppy.SDL3-CS": {
         "type": "Direct",
-        "requested": "[2026.722.0, )",
-        "resolved": "2026.722.0",
-        "contentHash": "Sof8ihhvW7z4YTVGoSjrAEeRiddIbvb9zXbEIfBoqRw38suzo6R5V+4krRVb4JwzyahS0tGFnNOxW2hHRr18Dg=="
+        "requested": "[2026.1217.0, )",
+        "resolved": "2026.1217.0",
+        "contentHash": "ogZgfnezomG3iKdpsnxAqZIEWON7PHo1/KQiEjjkA0Ko0Y5/xvtUF5T9oW/TbVrQ8iZotsMJfiWWFHUo7R10XA=="
       },
       "controlfs.core": {
         "type": "Project"
